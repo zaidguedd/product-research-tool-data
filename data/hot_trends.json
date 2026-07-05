@@ -1,0 +1,96 @@
+{
+  "last_updated": "2026-06-29",
+  "source_note": "Compiled from live market research (Google Trends, ad libraries, dropshipping intelligence sources). Update this file periodically to keep the tool's trend data fresh.",
+  "hot_products": [
+    {
+      "name": "FaceEase Massage Rest Kit",
+      "niche": "Beauty & Personal Care",
+      "why_trending": "Strong social engagement spike, taps into the wellness-at-home trend replacing spa visits",
+      "keyword": "facial massage rest kit"
+    },
+    {
+      "name": "MandalaGlow Solar Light",
+      "niche": "Home & Kitchen",
+      "why_trending": "Seasonal summer demand, visually appealing for short-form video content",
+      "keyword": "mandala solar garden light"
+    },
+    {
+      "name": "SplashBlast Water Gun",
+      "niche": "Outdoor & Car",
+      "why_trending": "Summer seasonal spike, high shareability on TikTok/Reels",
+      "keyword": "splash water gun toy"
+    },
+    {
+      "name": "GrillSpark Electric Brush",
+      "niche": "Home & Kitchen",
+      "why_trending": "BBQ season driver, strong before/after demo potential, ~$40 profit margin reported",
+      "keyword": "electric grill cleaning brush"
+    },
+    {
+      "name": "Personalized Pet Accessories",
+      "niche": "Pet Products",
+      "why_trending": "Highest reach signal of summer 2026 dataset (3M+ impressions/7 days) — personalization angle resonates strongly",
+      "keyword": "personalized pet name tag accessory"
+    },
+    {
+      "name": "Natural Digestion Supplements",
+      "niche": "Fitness & Wellness",
+      "why_trending": "Strong health/wellness signal tied to summer body & diet behavior shifts",
+      "keyword": "natural digestion supplement"
+    },
+    {
+      "name": "Weighted Comfort Plushies",
+      "niche": "Kids & Baby",
+      "why_trending": "Emotional support / anxiety-relief home decor trend, ~300% search volume spike reported",
+      "keyword": "weighted comfort plush toy"
+    },
+    {
+      "name": "Red Light Therapy Mask",
+      "niche": "Beauty & Personal Care",
+      "why_trending": "At-home wellness gadget replacing expensive spa/clinic treatments",
+      "keyword": "red light therapy face mask"
+    },
+    {
+      "name": "Posture Corrector",
+      "niche": "Fitness & Wellness",
+      "why_trending": "Evergreen wellness product, consistent demand, easy problem-solution marketing angle",
+      "keyword": "posture corrector brace"
+    },
+    {
+      "name": "Amphibious Water Shoes",
+      "niche": "Outdoor & Car",
+      "why_trending": "Summer beach/outdoor lifestyle category showing strong validated ad signal",
+      "keyword": "amphibious water shoes"
+    },
+    {
+      "name": "Anti-Wind Beach Parasol",
+      "niche": "Outdoor & Car",
+      "why_trending": "Summer outdoor category, consistent 7-day momentum across multiple brands",
+      "keyword": "anti wind beach umbrella parasol"
+    },
+    {
+      "name": "Peel-Off Nail Polish",
+      "niche": "Beauty & Personal Care",
+      "why_trending": "Convenience beauty trend, repeat-purchase consumable product",
+      "keyword": "peel off nail polish"
+    },
+    {
+      "name": "Silicone Air Fryer Liners",
+      "niche": "Home & Kitchen",
+      "why_trending": "High air fryer ownership + consumable/repeat purchase model, 60-70% margin reported",
+      "keyword": "silicone air fryer liner"
+    },
+    {
+      "name": "Wireless Charging Station",
+      "niche": "Tech Accessories",
+      "why_trending": "Recurring seasonal spike pattern, multi-device convenience angle",
+      "keyword": "multi device wireless charging station"
+    },
+    {
+      "name": "Mini Selfie Monitor (Creator Gadget)",
+      "niche": "Tech Accessories",
+      "why_trending": "Booming content creation economy, appeals to vloggers/streamers/TikTokers",
+      "keyword": "selfie monitor screen camera"
+    }
+  ]
+}
